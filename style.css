@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    padding: 40px;
+}
+
+.card{
+    padding: 10px;
+    margin: 15px 0px;
+    background-color: #A2AF9B;
+}
+
+select{
+    width: 100%;
+  height: 40px;
+  margin: 15px 0px;
+  border: none;
+  border-radius: 5px;
+
+
+}
+
+textarea{
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    height: 120px;
+    margin: 15px 0px;
+    padding-left: 10px;
+    font-size: 15px;
+
+    
+
+    
+}
+
+.formbtn{
+    background-color: #FED16A;
+    width: 100%;
+    border: none;
+    height: 35px;
+    border-radius: 5px;
+    color: black;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+
+ul{
+    padding: 10px;
+    width: 100%;
+    position: relative;
+    
+}
+
+
+.list-item{
+    padding: 10px;
+    width: 100%;
+    list-style: none;
+    border: 2px solid #F3E2D4 ;
+   
+
+
+
+    h1{
+        margin: 15px 0px;
+    }
+
+    p{
+        margin: 20px 0px;
+        font-weight: 700;
+    }
+
+    .deltebtn{
+
+        padding: 7px 15px;
+        background-color: red;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        position: relative;
+        left: 1130px;
+       
+    }
+}
+
+.removebtn{
+    padding: 10px 20px;
+    margin-left: 600px;
+
+    
+        background-color: red;
+        border: none;
+        border-radius: 5px;
+        color: white;
+
+}
+
+
